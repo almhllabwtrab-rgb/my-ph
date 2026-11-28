@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قفل هاتفي</string>
+    <string name="set_pin_hint">ادخل رمز القفل</string>
+    <string name="enable_lock">تفعيل القفل</string>
+    <string name="lock_now">قفل الآن</string>
+    <string name="enter_pin_to_unlock">ادخل الرمز لفتح القفل</string>
+    <string name="unlock">فتح</string>
+    <string name="wrong_pin">رمز غير صحيح</string>
+    <string name="overlay_permission_needed">يحتاج التطبيق إذن \"العرض فوق التطبيقات الأخرى\" ليعمل القفل، سيتم فتح شاشة الإذن الآن</string>
+</resources>
